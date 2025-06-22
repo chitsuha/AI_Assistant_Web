@@ -1,5 +1,7 @@
 # Digital Safety 课程设计项目
 
+![项目截图](./ProjectPreview.png)
+
 ## 一、项目功能概述
 
 本项目是一个基于Web的AI对话应用，95%的代码由AI完成。主要功能包括：
